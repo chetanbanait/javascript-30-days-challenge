@@ -77,7 +77,6 @@ let zz = false;
 console.log(!yy);
 console.log(!zz);
 
-
 //ternary operator task 14
 let i1 = 125;
 i1 === 125 ? console.log('positive') : console.log('negative');
